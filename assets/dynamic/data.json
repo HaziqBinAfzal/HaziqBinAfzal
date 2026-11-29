@@ -1,11 +1,11 @@
 {
   "account": "HaziqBinAfzal",
-  "updated_at": "2026-11-29 07:42 UTC",
+  "updated_at": "2026-11-29 20:42 UTC",
   "profile": {
     "login": "HaziqBinAfzal",
     "followers": 5,
     "following": 2,
-    "public_repos": 16
+    "public_repos": 17
   },
   "repos": [
     {
@@ -126,6 +126,15 @@
       "fork": false
     },
     {
+      "full_name": "HaziqBinAfzal/NOXIS",
+      "html_url": "https://github.com/HaziqBinAfzal/NOXIS",
+      "description": "NOXIS \u2014 AI-powered network classification, explainable intelligence and real-time behavioral anomaly detection.",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "language": "TypeScript",
+      "fork": false
+    },
+    {
       "full_name": "HaziqBinAfzal/sfvds",
       "html_url": "https://github.com/HaziqBinAfzal/sfvds",
       "description": "Linux file versioning and monitoring with Bash, SHA256 change detection, backups, and rollback",
@@ -154,18 +163,19 @@
     }
   ],
   "languages": {
-    "Python": 231533,
-    "HTML": 78603,
+    "Python": 368204,
+    "HTML": 79793,
     "PowerShell": 8196,
-    "Shell": 37348,
-    "JavaScript": 15121,
+    "Shell": 37855,
+    "JavaScript": 37965,
     "Batchfile": 689,
     "Dockerfile": 914,
     "VBScript": 291,
-    "CSS": 4775
+    "CSS": 74544,
+    "TypeScript": 205988
   },
   "contributions": {
-    "total": 611,
+    "total": 613,
     "daily": [
       {
         "date": "2025-11-30",
@@ -1625,11 +1635,11 @@
       },
       {
         "date": "2026-11-29",
-        "count": 0
+        "count": 2
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 222,
+    "commits": 223,
     "pull_requests": 7,
     "issues": 0
   }
