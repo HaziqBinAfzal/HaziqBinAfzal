@@ -1,6 +1,6 @@
 {
   "account": "HaziqBinAfzal",
-  "updated_at": "2026-12-03 07:50 UTC",
+  "updated_at": "2026-12-04 08:03 UTC",
   "profile": {
     "login": "HaziqBinAfzal",
     "followers": 5,
@@ -163,10 +163,10 @@
     }
   ],
   "languages": {
-    "Python": 368204,
-    "HTML": 79793,
+    "Python": 398494,
+    "HTML": 104890,
     "PowerShell": 8196,
-    "Shell": 37855,
+    "Shell": 38585,
     "JavaScript": 37965,
     "Batchfile": 689,
     "Dockerfile": 914,
@@ -175,7 +175,7 @@
     "TypeScript": 205988
   },
   "contributions": {
-    "total": 617,
+    "total": 627,
     "daily": [
       {
         "date": "2025-11-30",
@@ -1651,11 +1651,15 @@
       },
       {
         "date": "2026-12-03",
+        "count": 10
+      },
+      {
+        "date": "2026-12-04",
         "count": 0
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 225,
+    "commits": 235,
     "pull_requests": 7,
     "issues": 0
   }
