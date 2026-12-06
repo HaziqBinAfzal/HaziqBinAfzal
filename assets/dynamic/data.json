@@ -1,11 +1,11 @@
 {
   "account": "HaziqBinAfzal",
-  "updated_at": "2026-12-06 07:49 UTC",
+  "updated_at": "2026-12-06 20:43 UTC",
   "profile": {
     "login": "HaziqBinAfzal",
     "followers": 5,
     "following": 2,
-    "public_repos": 17
+    "public_repos": 18
   },
   "repos": [
     {
@@ -34,6 +34,15 @@
       "forks_count": 0,
       "language": "Python",
       "fork": true
+    },
+    {
+      "full_name": "HaziqBinAfzal/CHRONOS",
+      "html_url": "https://github.com/HaziqBinAfzal/CHRONOS",
+      "description": "CHRONOS \u2014 Local-first, evidence-grounded DevOps and engineering intelligence.",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "language": "Python",
+      "fork": false
     },
     {
       "full_name": "HaziqBinAfzal/DevOps-Project-01-Linux-Fundamentals",
@@ -163,16 +172,16 @@
     }
   ],
   "languages": {
-    "Python": 398494,
-    "HTML": 104890,
+    "Python": 983370,
+    "HTML": 125313,
     "PowerShell": 8196,
-    "Shell": 38585,
-    "JavaScript": 37965,
+    "Shell": 47877,
+    "JavaScript": 247573,
     "Batchfile": 689,
-    "Dockerfile": 914,
+    "Dockerfile": 1672,
     "VBScript": 291,
-    "CSS": 74544,
-    "TypeScript": 205988
+    "CSS": 166350,
+    "TypeScript": 238808
   },
   "contributions": {
     "total": 627,
@@ -1639,7 +1648,7 @@
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 235,
+    "commits": 236,
     "pull_requests": 7,
     "issues": 0
   }
