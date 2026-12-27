@@ -12,10 +12,10 @@ My practical experience comes from study, labs and collaborative projects. I am 
 
 ## Experience
 
-### Co-Founder & CTO — HR-Presents
+### Engineering Partner — HR-Presents
 **August 2026–present · Self-employed · Remote, Abu Dhabi, UAE**
 
-I co-founded HR-Presents with [Ruveeha Ashfaq](https://github.com/ruveeha33), Co-Founder & CEO, to develop practical software and technical learning resources.
+I work at HR-Presents with [Ruveeha Ashfaq](https://github.com/ruveeha33), Engineering Partner, to develop practical software and technical learning resources.
 
 - Jointly developed Sentrix, combining Python security, quality, formatting and complexity analysis with structured reporting.
 - Jointly developed AegisLog for defensive log analysis, investigation and supporting evidence review.
@@ -23,7 +23,7 @@ I co-founded HR-Presents with [Ruveeha Ashfaq](https://github.com/ruveeha33), Co
 - Use Python, Linux, Docker, Git and GitHub Actions in development and automation workflows.
 - Co-create technical courses and learning materials.
 
-Both founders contribute throughout the product lifecycle, with shared ownership and equal credit.
+Both engineering partners contribute throughout the product lifecycle, with shared ownership and equal credit.
 
 ### Udemy Instructor — Udemy
 **September 2026–present · Self-employed · Remote, UAE**
@@ -88,7 +88,7 @@ These reflect my profile's listed skills and learning areas; proficiency and imp
 
 ### Sentrix
 
-Jointly developed by **Haziq Afzal and Ruveeha Ashfaq** under HR-Presents. Both founders contribute across planning, design, implementation, testing, troubleshooting, documentation and release preparation.
+Jointly developed by **Haziq Afzal and Ruveeha Ashfaq** under HR-Presents. Both engineering partners contribute across planning, design, implementation, testing, troubleshooting, documentation and release preparation.
 
 Python security and quality analysis using Bandit, Pylint, Radon and Black, plus syntax validation and structured reporting. Security-framework references provide context rather than proof of compliance.
 
