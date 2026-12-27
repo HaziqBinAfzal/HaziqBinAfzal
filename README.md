@@ -4,7 +4,7 @@
 
 # Haziq Afzal
 
-![Co-Founder & CTO](https://img.shields.io/badge/Co--Founder_%26_CTO-1D4ED8?style=for-the-badge&logoColor=white)
+![Engineering Partner](https://img.shields.io/badge/Engineering_Partner-1D4ED8?style=for-the-badge&logoColor=white)
 ![Udemy Instructor](https://img.shields.io/badge/Udemy_Instructor-2563EB?style=for-the-badge&logo=udemy&logoColor=white)
 ![HR-Presents](https://img.shields.io/badge/HR--Presents-123B63?style=for-the-badge&logoColor=white)
 
@@ -131,9 +131,9 @@ Tools used in projects and labs, alongside subjects I am studying. [Skills and l
 
 ## Building together & teaching
 
-<img src="./founders-panel.svg" width="100%" alt="HR-Presents founders: Haziq Afzal — Co-Founder and CTO; Ruveeha Ashfaq — Co-Founder and CEO" />
+<img src="./founders-panel.svg" width="100%" alt="HR-Presents engineering partners: Haziq Afzal — Engineering Partner; Ruveeha Ashfaq — Engineering Partner" />
 
-I collaborate with **Ruveeha Ashfaq — Co-Founder & CEO, HR-Presents and Udemy Instructor**. [GitHub](https://github.com/ruveeha33) · [LinkedIn](https://www.linkedin.com/in/ruveeha-ashfaq/)
+I collaborate with **Ruveeha Ashfaq — Engineering Partner, HR-Presents and Udemy Instructor**. [GitHub](https://github.com/ruveeha33) · [LinkedIn](https://www.linkedin.com/in/ruveeha-ashfaq/)
 
 ### Our Udemy courses
 
@@ -172,13 +172,13 @@ Our shared work includes curriculum, demonstrations, recording, quizzes, present
 
 I build software, investigate system behavior and document what the evidence supports. My experience comes from study, hands-on labs and collaborative projects across Python, Linux, security, cloud and DevOps.
 
-At [HR-Presents](https://github.com/HR-Presents), I work with [Ruveeha Ashfaq](https://github.com/ruveeha33), Co-Founder & CEO, on software products and technical education. We share product ownership and credit throughout planning, development, testing, documentation and releases.
+At [HR-Presents](https://github.com/HR-Presents), I work with [Ruveeha Ashfaq](https://github.com/ruveeha33), Engineering Partner, on software products and technical education. We share product ownership and credit throughout planning, development, testing, documentation and releases.
 
 ### Experience
 
 | Role | Since | Work |
 | :--- | :--- | :--- |
-| **Co-Founder & CTO — HR-Presents** | Aug 2026 | Joint product development, testing, troubleshooting, documentation and release preparation |
+| **Engineering Partner — HR-Presents** | Aug 2026 | Joint product development, testing, troubleshooting, documentation and release preparation |
 | **Udemy Instructor** | Sep 2026 | Two published courses co-created with Ruveeha |
 | **Student Member — Al Nafi International College** | Aug 2026 | Structured learning and lab exercises across Linux, cloud, security and automation |
 
