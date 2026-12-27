@@ -1,11 +1,11 @@
 {
   "account": "HaziqBinAfzal",
-  "updated_at": "2026-12-26 22:04 UTC",
+  "updated_at": "2026-12-27 06:01 UTC",
   "profile": {
     "login": "HaziqBinAfzal",
     "followers": 6,
     "following": 2,
-    "public_repos": 19
+    "public_repos": 18
   },
   "repos": [
     {
@@ -67,15 +67,6 @@
       "html_url": "https://github.com/HaziqBinAfzal/docker-github-lab",
       "description": "Flask and Docker Compose learning lab with non-root containers, health checks, HTTP tests and GitHub Actions CI.",
       "stargazers_count": 1,
-      "forks_count": 0,
-      "language": "Python",
-      "fork": false
-    },
-    {
-      "full_name": "HaziqBinAfzal/exam-project",
-      "html_url": "https://github.com/HaziqBinAfzal/exam-project",
-      "description": null,
-      "stargazers_count": 0,
       "forks_count": 0,
       "language": "Python",
       "fork": false
@@ -181,11 +172,11 @@
     }
   ],
   "languages": {
-    "Python": 1748598,
-    "HTML": 167890,
+    "Python": 1661539,
+    "HTML": 136894,
     "PowerShell": 8196,
-    "Shell": 63535,
-    "JavaScript": 327767,
+    "Shell": 54185,
+    "JavaScript": 316915,
     "Batchfile": 689,
     "Dockerfile": 2509,
     "VBScript": 291,
@@ -194,36 +185,8 @@
     "Go": 55817
   },
   "contributions": {
-    "total": 668,
+    "total": 606,
     "daily": [
-      {
-        "date": "2025-12-21",
-        "count": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0
-      },
       {
         "date": "2025-12-28",
         "count": 0
@@ -1562,7 +1525,7 @@
       },
       {
         "date": "2026-11-27",
-        "count": 52
+        "count": 0
       },
       {
         "date": "2026-11-28",
@@ -1586,7 +1549,7 @@
       },
       {
         "date": "2026-12-03",
-        "count": 10
+        "count": 0
       },
       {
         "date": "2026-12-04",
@@ -1679,11 +1642,15 @@
       {
         "date": "2026-12-26",
         "count": 0
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 276,
-    "pull_requests": 7,
+    "commits": 216,
+    "pull_requests": 6,
     "issues": 0
   }
 }
