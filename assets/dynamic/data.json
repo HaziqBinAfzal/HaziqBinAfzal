@@ -1,6 +1,6 @@
 {
   "account": "HaziqBinAfzal",
-  "updated_at": "2027-01-01 20:04 UTC",
+  "updated_at": "2027-01-02 06:47 UTC",
   "profile": {
     "login": "HaziqBinAfzal",
     "followers": 6,
@@ -38,7 +38,7 @@
     {
       "full_name": "HaziqBinAfzal/carbon-assurance",
       "html_url": "https://github.com/HaziqBinAfzal/carbon-assurance",
-      "description": null,
+      "description": "Blockchain, AI and IoT-powered carbon credit and ESG data verification platform.",
       "stargazers_count": 0,
       "forks_count": 0,
       "language": "Python",
@@ -172,20 +172,19 @@
     }
   ],
   "languages": {
-    "Python": 1758973,
-    "HTML": 137249,
+    "Python": 917322,
+    "HTML": 94317,
     "PowerShell": 8196,
-    "Shell": 61564,
-    "JavaScript": 337918,
+    "Shell": 41896,
+    "JavaScript": 236721,
     "Batchfile": 689,
-    "Dockerfile": 2509,
+    "Dockerfile": 2057,
     "VBScript": 291,
-    "TypeScript": 785150,
-    "CSS": 373750,
-    "Go": 55817
+    "CSS": 166350,
+    "TypeScript": 238808
   },
   "contributions": {
-    "total": 618,
+    "total": 574,
     "daily": [
       {
         "date": "2025-12-28",
@@ -1577,15 +1576,15 @@
       },
       {
         "date": "2026-12-10",
-        "count": 7
+        "count": 0
       },
       {
         "date": "2026-12-11",
-        "count": 15
+        "count": 0
       },
       {
         "date": "2026-12-12",
-        "count": 3
+        "count": 0
       },
       {
         "date": "2026-12-13",
@@ -1597,7 +1596,7 @@
       },
       {
         "date": "2026-12-15",
-        "count": 11
+        "count": 0
       },
       {
         "date": "2026-12-16",
@@ -1621,7 +1620,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 5
+        "count": 0
       },
       {
         "date": "2026-12-22",
@@ -1649,11 +1648,11 @@
       },
       {
         "date": "2026-12-28",
-        "count": 3
+        "count": 0
       },
       {
         "date": "2026-12-29",
-        "count": 2
+        "count": 0
       },
       {
         "date": "2026-12-30",
@@ -1665,11 +1664,15 @@
       },
       {
         "date": "2027-01-01",
-        "count": 3
+        "count": 0
+      },
+      {
+        "date": "2027-01-02",
+        "count": 5
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 228,
+    "commits": 184,
     "pull_requests": 6,
     "issues": 0
   }
